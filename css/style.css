@@ -1037,12 +1037,14 @@ button.support-item {
   word-break: keep-all;
 }
 .support-apps-grid {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
   gap: .55rem;
 }
 .app-btn {
   display: flex;
+  flex: 0 0 calc((100% - 1.65rem) / 4);
   align-items: center;
   justify-content: center;
   min-height: 3.6rem;
