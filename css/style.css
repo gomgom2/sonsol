@@ -101,7 +101,8 @@ table {
   position: relative;
 }
 
-.main-visual-bg>video {
+.main-visual-bg>video,
+.main-visual-bg>img {
   position: absolute;
   width: 100%;
   height: 100%;
@@ -458,10 +459,14 @@ table {
 }
 
 .people-card figure {
+  position: relative;
   width: 100%;
   aspect-ratio: 1 / 1;
   overflow: hidden;
   border-radius: 1.25rem 1.25rem 0 0;
+}
+.people-slider.video-ratio .people-card figure {
+  aspect-ratio: 9 / 16;
 }
 
 .people-card figure img {
@@ -516,6 +521,7 @@ table {
   font-weight: 500;
   line-height: 1.2;
   text-align: center;
+  word-break: keep-all;
 }
 
 .highlight-list {
@@ -531,6 +537,17 @@ table {
   aspect-ratio: 16 / 9;
   border-radius: .8rem;
   background: #161616;
+}
+.highlight-video-frame .video-coming-soon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  color: #e7ddff;
+  font-size: 1.05rem;
+  letter-spacing: .02em;
+  text-align: center;
 }
 
 .highlight-video-frame iframe {
@@ -1004,4 +1021,101 @@ button.support-item {
   display: block;
   width: 100%;
   height: auto;
+}
+
+/* 후원 - 앱/은행 바로가기 버튼 */
+.support-apps {
+  padding: 0 1.2rem;
+  margin-bottom: 3.6rem;
+}
+.support-apps-guide {
+  margin: 0 0 1.4rem;
+  text-align: center;
+  font-size: clamp(1rem, 2.5vw, 1.3rem);
+  line-height: 1.5;
+  font-weight: 700;
+  word-break: keep-all;
+}
+.support-apps-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: .55rem;
+}
+.app-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 3.6rem;
+  padding: .6rem .18rem;
+  border: 0;
+  border-radius: .85rem;
+  font-family: inherit;
+  font-size: 1.02rem;
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -.01em;
+  word-break: keep-all;
+  text-align: center;
+  cursor: pointer;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, .08);
+  transition: transform .08s ease, filter .15s ease;
+}
+.app-btn:hover {
+  filter: brightness(1.04);
+}
+.app-btn:active {
+  transform: translateY(1px);
+}
+.app-toss {
+  background: #0064FF;
+  color: #fff;
+}
+.app-kakaobank {
+  background: #FFE300;
+  color: #1A1A1A;
+}
+.app-naverpay {
+  background: #03C75A;
+  color: #fff;
+}
+.app-nh {
+  background: #0A8D3C;
+  color: #fff;
+}
+.app-kb {
+  background: #FFB600;
+  color: #3a2d00;
+}
+.app-shinhan {
+  background: #0046FF;
+  color: #fff;
+}
+.app-woori {
+  background: #0073C6;
+  color: #fff;
+}
+.app-hana {
+  background: #009490;
+  color: #fff;
+}
+.support-toast {
+  position: fixed;
+  left: 50%;
+  bottom: 6.5rem;
+  transform: translateX(-50%) translateY(.8rem);
+  max-width: 88vw;
+  padding: .7rem 1.1rem;
+  border-radius: 999px;
+  background: rgba(20, 20, 20, .92);
+  color: #fff;
+  font-size: .9rem;
+  text-align: center;
+  z-index: 9999;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity .2s ease, transform .2s ease;
+}
+.support-toast.show {
+  opacity: 1;
+  transform: translateX(-50%) translateY(0);
 }
