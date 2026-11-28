@@ -230,10 +230,8 @@
 					<button type="button" class="app-btn app-kakaobank" data-app="kakaobank" data-name="카카오뱅크">카카오뱅크</button>
 					<button type="button" class="app-btn app-naverpay" data-app="naverpay" data-name="네이버페이">네이버페이</button>
 					<button type="button" class="app-btn app-nh" data-app="nh" data-name="농협">농협</button>
-					<button type="button" class="app-btn app-kb" data-app="kb" data-name="국민은행">국민은행</button>
 					<button type="button" class="app-btn app-shinhan" data-app="shinhan" data-name="신한은행">신한은행</button>
 					<button type="button" class="app-btn app-woori" data-app="woori" data-name="우리은행">우리은행</button>
-					<button type="button" class="app-btn app-hana" data-app="hana" data-name="하나은행">하나은행</button>
 				</div>
 			</div>
 			<div class="support-box">
@@ -515,7 +513,7 @@
 			const schemes = {
 				toss: 'supertoss://send?bank=' + encodeURIComponent('농협') + '&accountNo=' + ACCT_NO,
 				kakaobank: 'kakaobank://',
-				naverpay: 'npay://',
+				naverpay: 'naversearchapp://inappbrowser',
 				nh: 'nhallone://',
 				kb: 'kBbank://',
 				shinhan: 'shinhansol://',
